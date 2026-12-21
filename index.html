@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#423728">
@@ -51,6 +52,27 @@
 @media(max-width:800px){.gallery-section{padding:65px 0}.gallery-grid{gap:14px}.gallery-item{max-width:100%}}
 
   </style>
+
+<style>
+/* تعديلات واجهة الصفحة الرئيسية */
+.hero{ text-align:center; }
+.hero-content{ width:min(100% - 48px,900px); margin-inline:auto; display:flex; flex-direction:column; align-items:center; padding:100px 0 110px; }
+.hero-brand-title{ display:block; direction:ltr; color:var(--gold); font-family:var(--serif); font-size:clamp(25px,4vw,38px); letter-spacing:2px; margin-bottom:16px; }
+.hero h1{ max-width:100%; font-size:clamp(35px,5.5vw,62px); line-height:1.35; margin:0 0 12px; }
+.hero-subtitle{ display:block; font-size:clamp(19px,3vw,29px); color:var(--gold); font-weight:500; margin-top:4px; }
+.hero-slogan{ color:var(--cream); font-size:clamp(20px,3vw,28px); font-weight:500; margin:10px 0 18px; }
+.hero-content>p{ max-width:650px; margin:0 auto 28px; }
+.hero-actions{ justify-content:center; }
+.hero-caption{ display:none; }
+.section-kicker,.section-heading .overline,.video-heading .overline,.client-panel>.overline{ display:none !important; }
+.work-section .section-heading h2,.gallery-section .section-heading h2{ margin-top:0; }
+.video-grid{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+.video-card video{ display:block; width:100%; max-width:320px; aspect-ratio:9/16; height:auto; object-fit:contain; background:#090806; margin:0 auto; }
+.video-note{ display:none !important; }
+.gallery-cta{ display:flex; justify-content:center; margin-top:36px; }
+@media(max-width:800px){.hero-content{padding:80px 0 90px}.hero h1{font-size:clamp(34px,8vw,50px)}.hero-subtitle{font-size:clamp(18px,5vw,24px)}.video-grid{grid-template-columns:1fr}.video-card video{width:min(100%,320px)}}
+</style>
+
 </head>
 <body>
   <header class="site-header" id="siteHeader">
@@ -71,20 +93,18 @@
     <section class="hero">
       <div class="hero-lines"></div>
       <div class="container hero-content">
-        <span class="eyebrow"><i></i> ABDULSHAFI SMART</span>
-        <h1>نحو مساحة<br><em>تعكس ذوقك</em></h1>
+        <span class="hero-brand-title">Abdel Shafi Smart</span>
+        <h1>عبدالشافي سمارت <span class="hero-subtitle">للتشطيبات والديكور</span></h1>
+        <h2 class="hero-slogan">نحو مساحة تعكس ذوقك</h2>
         <p>نحوّل رؤيتك إلى واقع من خلال أعمال التشطيب والديكور التي تجمع بين الجودة والإتقان والجمال.</p>
         <div class="hero-actions">
-          <a class="btn btn-gold" href="contact.html">تواصل معنا <span>←</span></a>
-          <a class="text-link" href="#about">اكتشف الشركة <span>↓</span></a>
+          <a class="btn btn-gold" href="#work">اكتشف الآن <span>↓</span></a>
         </div>
       </div>
-      <div class="hero-caption"><span>01</span><b>تشطيبات وديكورات</b><small>جودة في التنفيذ · اهتمام بالتفاصيل</small></div>
     </section>
 
     <section class="section about-section" id="about">
       <div class="container about-grid">
-        <div class="section-kicker"><span>01 / من نحن</span><div></div></div>
         <div class="about-copy">
           <h2>من نحن</h2>
           <h3>عبدالشافي سمارت للتشطيبات والديكور <span>(Abdulshafi Smart)</span></h3>
@@ -96,34 +116,33 @@
       </div>
     </section>
 
-    <section class="section work-section">
+    <section class="section work-section" id="work">
       <div class="container">
         <div class="section-heading">
-          <div><span class="overline">02 / أعمالنا</span><h2>نصنع مساحات<br><em>تليق بتطلعاتك</em></h2></div>
+          <div><h2>نصنع مساحات<br><em>تليق بتطلعاتك</em></h2></div>
           <p>نهتم بكل تفصيلة في رحلة التنفيذ، بداية من تجهيز المساحة وحتى اللمسات النهائية.</p>
         </div>
         <div class="work-panels">
           <article class="client-panel">
-            <span class="panel-number">01</span>
+            
             <div class="panel-icon">✳</div>
-            <span class="overline">عملاؤنا</span>
+            
             <h3>ثقتكم هي أساس نجاحنا</h3>
             <p>نفتخر بثقة عملائنا من الأفراد وأصحاب العقارات والمستثمرين والشركات والمؤسسات، ونسعى دائمًا إلى بناء علاقات طويلة الأمد معهم من خلال تقديم خدمات التشطيب والديكور التي تلبي احتياجاتهم وتواكب تطلعاتهم.</p>
           </article>
           <article class="video-panel">
-            <span class="panel-number">02</span>
-            <div class="video-heading"><span class="overline">نماذج من أعمالنا</span><h3>شاهد بعضًا من<br>تنفيذاتنا</h3></div>
+            
+            <div class="video-heading"><h3>نماذج من أعمالنا</h3></div>
             <div class="video-grid">
               <div class="video-card">
-                <iframe src="https://drive.google.com/file/d/1dQnrMeHSY4UjSFa8hKuHurZvaT_OTAa-/preview" title="نموذج من أعمال عبدالشافي سمارت الأول" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe>
+                <video controls playsinline preload="metadata"><source src="shaf.mp4" type="video/mp4">متصفحك لا يدعم تشغيل الفيديو.</video>
                 <span>نموذج أعمال 01</span>
               </div>
               <div class="video-card">
-                <iframe src="https://drive.google.com/file/d/19kzVHHT2xEE3xkoAublMvDwNW8Iemfv9/preview" title="نموذج من أعمال عبدالشافي سمارت الثاني" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe>
+                <video controls playsinline preload="metadata"><source src="Saf.mp4" type="video/mp4">متصفحك لا يدعم تشغيل الفيديو.</video>
                 <span>نموذج أعمال 02</span>
               </div>
             </div>
-            <p class="video-note">استخدم أزرار التشغيل والإيقاف الموجودة أسفل مشغل الفيديو للتحكم في المشاهدة.</p><p class="video-note">إذا لم يظهر أحد الفيديوهات، تأكد من إعدادات المشاركة في Google Drive واجعل الوصول متاحًا لأي شخص لديه الرابط.</p>
           </article>
         </div>
       </div>
@@ -133,7 +152,7 @@
     <section class="gallery-section" id="gallery">
       <div class="container">
         <div class="section-heading">
-          <div><span class="overline">03 / معرض الصور</span><h2>شاهد شقتك<br><em>بعد التشطيب</em></h2></div>
+          <div><h2>شاهد شقتك بعد التشطيب 3D</h2></div>
           <p class="gallery-intro">جولة بين مجموعة من تفاصيل التشطيب والديكور، من غرف النوم والحمامات إلى المساحات الداخلية واللمسات النهائية.</p>
         </div>
         <div class="gallery-grid">
@@ -181,6 +200,9 @@
             <img src="https://i.postimg.cc/02L7FWB1/Masterroom1.jpg" alt="صورة من أعمال عبدالشافي سمارت للتشطيبات والديكور" loading="lazy">
             <span class="gallery-caption">تفاصيل من تنفيذاتنا</span>
           </div>
+        </div>
+        <div class="gallery-cta">
+          <a href="packages.html" class="btn btn-dark">اكتشف الباقات <span>←</span></a>
         </div>
       </div>
     </section>
