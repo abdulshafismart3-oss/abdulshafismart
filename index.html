@@ -1,166 +1,224 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#423728"><title>الباقات | عبدالشافي سمارت</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet"><style>
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#423728">
+  <meta name="description" content="عبدالشافي سمارت للتشطيبات والديكور — تشطيبات عقارية وديكورات وإشراف على التنفيذ.">
+  <title>عبدالشافي سمارت | التشطيبات والديكور</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap');
 :root{--brown:#423728;--gold:#B49674;--black:#090806;--cream:#FCF5F3;--white:#fff;--muted:#82786d;--line:rgba(66,55,40,.15);--serif:'Playfair Display',Georgia,serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--black);font-family:'Cairo',sans-serif;line-height:1.8}a{color:inherit;text-decoration:none}.container{width:min(1160px,calc(100% - 48px));margin:auto}
 .site-header{height:88px;background:rgba(252,245,243,.96);border-bottom:1px solid var(--line);position:relative;z-index:20;transition:transform .35s ease,box-shadow .35s ease}.site-header.is-hidden{transform:translateY(-105%)}.site-header.scrolled{box-shadow:0 8px 28px rgba(9,8,6,.07)}
 .nav-wrap{height:100%;width:min(1240px,calc(100% - 48px));margin:auto;display:flex;align-items:center;justify-content:space-between;direction:ltr}.brand{height:72px;display:flex;align-items:center;max-width:190px}.brand img{display:block;max-width:170px;max-height:66px;object-fit:contain}.main-nav{display:flex;align-items:center;gap:42px;direction:rtl}.main-nav a{font-size:14px;font-weight:700;color:var(--brown);position:relative;padding:9px 0;transition:color .2s}.main-nav a:after{content:"";position:absolute;bottom:0;right:0;width:0;height:2px;background:var(--gold);transition:width .25s}.main-nav a:hover,.main-nav a.active{color:var(--gold)}.main-nav a:hover:after,.main-nav a.active:after{width:100%}.menu-toggle{display:none;background:none;border:0;padding:10px;cursor:pointer}.menu-toggle span{display:block;width:25px;height:2px;background:var(--brown);margin:6px}
 .hero{min-height:650px;background:var(--brown);color:var(--cream);position:relative;overflow:hidden;display:flex;align-items:center}.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 78% 44%,rgba(180,150,116,.22),transparent 42%),linear-gradient(110deg,transparent 45%,rgba(9,8,6,.22))}.hero-lines{position:absolute;left:7%;top:9%;width:42%;height:82%;border:1px solid rgba(180,150,116,.3);transform:skewY(-12deg);opacity:.65}.hero-lines:before,.hero-lines:after{content:"";position:absolute;border:1px solid rgba(180,150,116,.24);inset:8% 9%}.hero-lines:after{inset:17% 18%}.hero-content{position:relative;z-index:1;padding:90px 0 120px}.eyebrow,.overline{font-size:11px;letter-spacing:2px;font-weight:700;color:var(--gold);display:inline-flex;align-items:center;gap:10px}.eyebrow{direction:ltr}.eyebrow i{width:24px;height:1px;background:var(--gold);display:inline-block}.hero h1,.inner-hero h1{font-size:clamp(48px,7vw,86px);line-height:1.25;margin:22px 0 18px;font-weight:700;max-width:650px}.hero h1 em,.section-heading h2 em,.empty-content h2 em{font-family:var(--serif);font-weight:500;color:var(--gold);font-style:normal}.hero-content>p{max-width:510px;color:rgba(252,245,243,.76);font-size:16px;margin:0 0 32px}.hero-actions{display:flex;align-items:center;gap:30px}.btn{min-height:50px;padding:11px 25px;display:inline-flex;align-items:center;justify-content:center;gap:22px;font-size:13px;font-weight:700;transition:transform .2s,background .2s}.btn:hover{transform:translateY(-3px)}.btn-gold{background:var(--gold);color:var(--black)}.btn-light{background:var(--cream);color:var(--brown)}.btn-dark{background:var(--brown);color:var(--cream)}.text-link{font-size:13px;color:var(--cream)}.text-link span{color:var(--gold);margin-right:8px}.hero-caption{position:absolute;bottom:35px;left:max(24px,calc((100% - 1160px)/2));display:grid;grid-template-columns:auto auto;column-gap:13px;align-items:center;color:var(--gold)}.hero-caption span{grid-row:span 2;font-family:var(--serif);font-size:28px}.hero-caption b{font-size:12px;color:var(--cream)}.hero-caption small{font-size:10px;color:rgba(252,245,243,.55)}
-.section{padding:110px 0}.about-grid{display:grid;grid-template-columns:180px 1fr 250px;gap:48px;align-items:start}.section-kicker{display:flex;align-items:center;gap:15px;color:var(--gold);font-size:11px;font-weight:700;letter-spacing:1px;padding-top:14px}.section-kicker div{height:1px;background:var(--gold);width:35px}.about-copy h2{font-size:38px;color:var(--brown);margin:0 0 22px}.about-copy h3{font-size:21px;color:var(--brown);margin:0 0 16px}.about-copy h3 span{font-family:var(--serif);font-size:17px;color:var(--gold);direction:ltr;display:inline-block}.about-copy p{color:#6e655b;font-size:14px;line-height:2.2;margin:0 0 14px}.under-link{display:inline-flex;gap:20px;color:var(--brown);font-size:13px;font-weight:700;margin-top:20px;border-bottom:1px solid var(--gold);padding-bottom:7px}.under-link span{color:var(--gold)}.about-mark{height:265px;background:#eee4dc;display:flex;flex-direction:column;justify-content:center;align-items:center;color:var(--brown);position:relative;overflow:hidden}.about-mark:before,.about-mark:after{content:"";position:absolute;width:190px;height:190px;border:1px solid rgba(180,150,116,.5);transform:rotate(45deg)}.about-mark:after{width:145px;height:145px}.about-mark span,.about-mark strong,.about-mark small{position:relative;z-index:1}.about-mark span{font-family:var(--serif);font-size:12px;letter-spacing:4px;color:var(--gold)}.about-mark strong{font-size:24px;line-height:1.5;text-align:center;margin:8px}.about-mark small{font-size:8px;letter-spacing:2px}
-.work-section{background:#f3ebe5}.section-heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:48px;gap:30px}.section-heading h2{font-size:43px;line-height:1.4;color:var(--brown);margin:12px 0 0}.section-heading>p{max-width:350px;color:var(--muted);font-size:13px;margin:0 0 8px}.work-panels{display:grid;grid-template-columns:.82fr 1.5fr;gap:22px}.client-panel,.video-panel{padding:38px;background:var(--cream);position:relative;min-height:350px}.panel-number{position:absolute;left:30px;top:23px;color:#c5b5a5;font-family:var(--serif);font-size:20px}.panel-icon{font-size:34px;color:var(--gold);margin:24px 0 14px}.client-panel h3,.video-heading h3{font-size:24px;color:var(--brown);line-height:1.5;margin:10px 0 16px}.client-panel p{font-size:13px;line-height:2.2;color:var(--muted);margin:0}.video-panel{background:var(--brown);color:var(--cream)}.video-heading h3{color:var(--cream);font-size:27px}.video-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:25px}.video-card iframe{width:100%;aspect-ratio:16/9;border:0;background:#211c16;display:block}.video-card>span{font-size:11px;color:var(--gold);display:block;margin-top:8px}.video-note{font-size:10px;color:rgba(252,245,243,.55);margin:15px 0 0}
+.section{padding:110px 0}.about-grid{display:block}.about-copy{width:100%;max-width:980px;margin:0 auto;text-align:right}.about-copy p{text-align:justify;text-align-last:right}.section-kicker{display:flex;align-items:center;gap:15px;color:var(--gold);font-size:11px;font-weight:700;letter-spacing:1px;padding-top:14px}.section-kicker div{height:1px;background:var(--gold);width:35px}.about-copy h2{font-size:38px;color:var(--brown);margin:0 0 22px}.about-copy h3{font-size:21px;color:var(--brown);margin:0 0 16px}.about-copy h3 span{font-family:var(--serif);font-size:17px;color:var(--gold);direction:ltr;display:inline-block}.about-copy p{color:#6e655b;font-size:14px;line-height:2.2;margin:0 0 14px}.under-link{display:inline-flex;gap:20px;color:var(--brown);font-size:13px;font-weight:700;margin-top:20px;border-bottom:1px solid var(--gold);padding-bottom:7px}.under-link span{color:var(--gold)}.about-mark{height:265px;background:#eee4dc;display:flex;flex-direction:column;justify-content:center;align-items:center;color:var(--brown);position:relative;overflow:hidden}.about-mark:before,.about-mark:after{content:"";position:absolute;width:190px;height:190px;border:1px solid rgba(180,150,116,.5);transform:rotate(45deg)}.about-mark:after{width:145px;height:145px}.about-mark span,.about-mark strong,.about-mark small{position:relative;z-index:1}.about-mark span{font-family:var(--serif);font-size:12px;letter-spacing:4px;color:var(--gold)}.about-mark strong{font-size:24px;line-height:1.5;text-align:center;margin:8px}.about-mark small{font-size:8px;letter-spacing:2px}
+.work-section{background:#f3ebe5}.section-heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:48px;gap:30px}.section-heading h2{font-size:43px;line-height:1.4;color:var(--brown);margin:12px 0 0}.section-heading>p{max-width:350px;color:var(--muted);font-size:13px;margin:0 0 8px}.work-panels{display:grid;grid-template-columns:.82fr 1.5fr;gap:22px}.client-panel,.video-panel{padding:38px;background:var(--cream);position:relative;min-height:350px}.panel-number{position:absolute;left:30px;top:23px;color:#c5b5a5;font-family:var(--serif);font-size:20px}.panel-icon{font-size:34px;color:var(--gold);margin:24px 0 14px}.client-panel h3,.video-heading h3{font-size:24px;color:var(--brown);line-height:1.5;margin:10px 0 16px}.client-panel p{font-size:13px;line-height:2.2;color:var(--muted);margin:0}.video-panel{background:var(--brown);color:var(--cream)}.video-heading h3{color:var(--cream);font-size:27px}.video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:25px;align-items:start}.video-card iframe{display:block;width:100%;max-width:320px;aspect-ratio:9/16;height:auto;border:0;background:#090806;margin:0 auto;}.video-card>span{font-size:11px;color:var(--gold);display:block;margin-top:8px}.video-note{font-size:10px;color:rgba(252,245,243,.55);margin:15px 0 0}
 .closing-strip{background:var(--gold);padding:42px 0}.closing-inner{display:flex;align-items:center;justify-content:space-between;gap:20px}.closing-inner>span{font-size:12px;color:var(--brown)}.closing-inner h2{font-size:26px;color:var(--brown);margin:0}
 .site-footer{background:var(--black);color:var(--cream);padding:65px 0 20px}.footer-main{display:grid;grid-template-columns:2fr 1fr 1fr;gap:50px;padding-bottom:45px}.footer-brand img{width:150px;max-height:75px;object-fit:contain;background:var(--cream);padding:5px}.footer-brand p{font-size:12px;color:rgba(252,245,243,.58);line-height:2;margin:18px 0 0}.footer-col{display:flex;flex-direction:column;gap:9px}.footer-col h4{font-size:13px;color:var(--gold);margin:0 0 10px}.footer-col a{font-size:12px;color:rgba(252,245,243,.7);width:max-content;max-width:100%;transition:color .2s}.footer-col a:hover{color:var(--gold)}.footer-bottom{border-top:1px solid rgba(252,245,243,.13);padding-top:18px;display:flex;justify-content:space-between;gap:20px;color:rgba(252,245,243,.42);font-size:10px}
 .inner-hero{background:var(--brown);color:var(--cream);padding:90px 0 75px;position:relative;overflow:hidden}.inner-hero:after{content:"";position:absolute;width:390px;height:390px;border:1px solid rgba(180,150,116,.25);border-radius:50%;left:-80px;top:-190px;box-shadow:0 0 0 35px rgba(180,150,116,.035),0 0 0 70px rgba(180,150,116,.025)}.inner-hero .container{position:relative;z-index:1}.inner-hero h1{font-size:58px;margin:12px 0}.inner-hero p{font-size:14px;color:rgba(252,245,243,.7);margin:0}.breadcrumb{display:flex;gap:12px;margin-top:30px;font-size:11px;color:rgba(252,245,243,.5)}.breadcrumb b{color:var(--gold);font-weight:600}.packages-empty{min-height:430px;display:flex;align-items:center;text-align:center}.empty-content{display:flex;align-items:center;flex-direction:column}.empty-symbol{font-size:35px;color:var(--gold);margin-bottom:8px}.empty-content h2{font-size:39px;line-height:1.5;color:var(--brown);margin:12px 0}.empty-content p{max-width:530px;font-size:13px;color:var(--muted);margin:0 0 25px}.contact-section{padding-top:85px;padding-bottom:100px}.contact-heading{margin-bottom:40px}.contact-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.contact-card{min-height:210px;background:#f1e8e0;border:1px solid transparent;padding:25px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;position:relative;transition:background .25s,border .25s,transform .25s}.contact-card:hover{background:#fffaf7;border-color:var(--gold);transform:translateY(-5px)}.contact-icon{width:43px;height:43px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--brown);font-size:22px;margin-bottom:18px}.social-letter{font-family:Arial,sans-serif;font-weight:bold}.contact-card small{font-size:11px;color:var(--muted)}.contact-card strong{font-size:17px;color:var(--brown);margin-top:3px}.contact-card .card-arrow{position:absolute;left:22px;bottom:22px;color:var(--gold);font-size:18px}
-@media(max-width:800px){.container{width:min(100% - 36px,620px)}.site-header{height:75px}.nav-wrap{width:calc(100% - 32px)}.brand{height:65px;max-width:150px}.brand img{max-width:140px;max-height:58px}.menu-toggle{display:block;z-index:22}.main-nav{position:absolute;top:74px;right:0;left:0;background:var(--cream);padding:15px 25px 24px;display:flex;flex-direction:column;align-items:stretch;gap:5px;box-shadow:0 15px 20px rgba(9,8,6,.08);transform:translateY(-10px);opacity:0;visibility:hidden;transition:.25s;direction:rtl}.main-nav.open{transform:translateY(0);opacity:1;visibility:visible}.main-nav a{padding:11px 5px;border-bottom:1px solid var(--line)}.main-nav a:after{display:none}.hero{min-height:590px}.hero-content{padding:80px 0 120px}.hero h1{font-size:58px}.hero-content>p{font-size:14px}.hero-lines{left:-20%;width:90%;opacity:.35}.about-grid{grid-template-columns:1fr;gap:22px}.section{padding:75px 0}.section-kicker{padding:0}.about-mark{display:none}.about-copy h2{font-size:32px;margin-bottom:12px}.about-copy h3{font-size:18px}.section-heading{display:block}.section-heading h2{font-size:36px}.section-heading>p{margin-top:18px}.work-panels{grid-template-columns:1fr}.client-panel,.video-panel{padding:28px}.closing-inner{flex-wrap:wrap}.closing-inner h2{font-size:22px}.footer-main{grid-template-columns:1fr 1fr;gap:32px}.footer-brand{grid-column:1/-1}.inner-hero{padding:70px 0 55px}.inner-hero h1{font-size:48px}.contact-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:480px){.hero{min-height:560px}.hero h1{font-size:49px}.hero-actions{gap:18px}.btn{padding:10px 17px}.hero-caption{bottom:22px}.video-grid{grid-template-columns:1fr}.video-card iframe{aspect-ratio:16/9}.footer-main{grid-template-columns:1fr 1fr;gap:25px 15px}.footer-bottom{flex-direction:column;gap:5px}.contact-grid{grid-template-columns:1fr 1fr;gap:10px}.contact-card{min-height:175px;padding:17px}.contact-card strong{font-size:14px}.contact-icon{width:38px;height:38px;margin-bottom:12px}.closing-inner{align-items:flex-start;flex-direction:column}.closing-inner .btn{align-self:flex-start}.empty-content h2{font-size:32px}}
+@media(max-width:800px){.container{width:min(100% - 36px,620px)}.site-header{height:75px}.nav-wrap{width:calc(100% - 32px)}.brand{height:65px;max-width:150px}.brand img{max-width:140px;max-height:58px}.menu-toggle{display:block;z-index:22}.main-nav{position:absolute;top:74px;right:0;left:0;background:var(--cream);padding:15px 25px 24px;display:flex;flex-direction:column;align-items:stretch;gap:5px;box-shadow:0 15px 20px rgba(9,8,6,.08);transform:translateY(-10px);opacity:0;visibility:hidden;transition:.25s;direction:rtl}.main-nav.open{transform:translateY(0);opacity:1;visibility:visible}.main-nav a{padding:11px 5px;border-bottom:1px solid var(--line)}.main-nav a:after{display:none}.hero{min-height:590px}.hero-content{padding:80px 0 120px}.hero h1{font-size:58px}.hero-content>p{font-size:14px}.hero-lines{left:-20%;width:90%;opacity:.35}.about-grid{display:block}.about-copy{max-width:100%}.section{padding:75px 0}.section-kicker{padding:0}.about-copy h2{font-size:32px;margin-bottom:12px}.about-copy h3{font-size:18px}.section-heading{display:block}.section-heading h2{font-size:36px}.section-heading>p{margin-top:18px}.work-panels{grid-template-columns:1fr}.client-panel,.video-panel{padding:28px}.closing-inner{flex-wrap:wrap}.closing-inner h2{font-size:22px}.footer-main{grid-template-columns:1fr 1fr;gap:32px}.footer-brand{grid-column:1/-1}.inner-hero{padding:70px 0 55px}.inner-hero h1{font-size:48px}.contact-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.video-grid{grid-template-columns:1fr}.video-card iframe{width:min(100%,320px);aspect-ratio:9/16;height:auto}.hero{min-height:560px}.hero h1{font-size:49px}.hero-actions{gap:18px}.btn{padding:10px 17px}.hero-caption{bottom:22px}.video-grid{grid-template-columns:1fr}.video-card iframe{width:min(100%,320px);aspect-ratio:9/16;height:auto}.footer-main{grid-template-columns:1fr 1fr;gap:25px 15px}.footer-bottom{flex-direction:column;gap:5px}.contact-grid{grid-template-columns:1fr 1fr;gap:10px}.contact-card{min-height:175px;padding:17px}.contact-card strong{font-size:14px}.contact-icon{width:38px;height:38px;margin-bottom:12px}.closing-inner{align-items:flex-start;flex-direction:column}.closing-inner .btn{align-self:flex-start}.empty-content h2{font-size:32px}}
 
+  
+/* Project photo gallery */
+.gallery-section{background:var(--cream);padding:105px 0}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:190px;gap:14px}
+.gallery-item{display:block;position:relative;overflow:hidden;background:#e8ded5;isolation:isolate}
+.gallery-item img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .55s ease}
+.gallery-item:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(9,8,6,.42));opacity:.65;pointer-events:none}
+.gallery-item:hover img{transform:scale(1.055)}
+.gallery-item:nth-child(1){grid-column:span 2;grid-row:span 2}
+.gallery-item:nth-child(4),.gallery-item:nth-child(7){grid-row:span 2}
+.gallery-item:nth-child(9){grid-column:span 2}
+.gallery-item:nth-child(11){grid-column:span 2}
+.gallery-caption{position:absolute;z-index:1;right:17px;bottom:13px;color:#fff;font-size:11px;font-weight:600;letter-spacing:.3px}
+.gallery-intro{max-width:470px;color:var(--muted);font-size:13px;line-height:2;margin:14px 0 0}
+@media(max-width:800px){.gallery-section{padding:75px 0}.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:155px;gap:10px}.gallery-item:nth-child(1){grid-column:span 2;grid-row:span 2}.gallery-item:nth-child(4),.gallery-item:nth-child(7){grid-row:span 1}.gallery-item:nth-child(9),.gallery-item:nth-child(11){grid-column:span 2}}
+@media(max-width:480px){.gallery-grid{grid-auto-rows:125px;gap:8px}.gallery-item:nth-child(1){grid-row:span 2}.gallery-caption{right:10px;bottom:8px;font-size:10px}}
 
-.packages-section{padding:78px 0 95px}
-.packages-intro{max-width:680px;color:var(--muted);font-size:14px;line-height:2;margin:-20px 0 38px}
-.package-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.package-card{appearance:none;text-align:right;width:100%;border:1px solid rgba(180,150,116,.35);background:#fffaf7;padding:27px 25px;min-height:205px;cursor:pointer;position:relative;transition:transform .25s,border-color .25s,box-shadow .25s;color:var(--brown);font-family:inherit}
-.package-card:hover,.package-card:focus-visible{transform:translateY(-5px);border-color:var(--gold);box-shadow:0 15px 35px rgba(66,55,40,.1);outline:none}
-.package-card:after{content:"↗";position:absolute;left:22px;bottom:20px;color:var(--gold);font-size:22px}
-.package-card .package-en{display:block;font-family:var(--serif);direction:ltr;text-align:right;color:var(--gold);font-size:12px;letter-spacing:2px}
-.package-card h3{font-size:25px;margin:9px 0 0;color:var(--brown)}
-.package-card .package-price{display:block;font-size:14px;font-weight:700;margin-top:5px}
-.package-card .package-unit{display:block;color:var(--muted);font-size:11px;margin-top:3px}
-.package-card.supervision{background:var(--brown);color:var(--cream);border-color:var(--brown)}
-.package-card.supervision h3{color:var(--cream)}
-.package-card.supervision .package-unit{color:rgba(252,245,243,.68)}
-.package-card.supervision .package-en{color:var(--gold)}
-.modal-backdrop{position:fixed;inset:0;background:rgba(9,8,6,.72);z-index:1000;display:none;align-items:center;justify-content:center;padding:18px}
-.modal-backdrop.open{display:flex}
-.package-modal{width:min(920px,100%);max-height:min(88vh,900px);overflow:auto;background:var(--cream);color:var(--brown);position:relative;padding:36px 38px 32px;box-shadow:0 25px 80px rgba(0,0,0,.3);animation:modalIn .22s ease}
-@keyframes modalIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
-.modal-close{position:sticky;top:0;margin-right:auto;margin-top:-15px;margin-left:-15px;width:42px;height:42px;border:1px solid var(--line);background:#fffaf7;color:var(--brown);font-size:25px;line-height:1;cursor:pointer;display:grid;place-items:center;z-index:2}
-.modal-head{padding:0 0 22px;border-bottom:1px solid var(--line);margin-top:-24px}
-.modal-head .overline{margin-top:8px}
-.modal-head h2{font-size:34px;line-height:1.4;margin:8px 0 0;color:var(--brown)}
-.modal-head h2 small{display:block;font-size:14px;color:var(--gold);font-weight:700;margin-top:3px}
-.modal-head p{font-size:13px;color:var(--muted);margin:8px 0 0}
-.modal-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;padding:24px 0}
-.modal-group{background:#fffaf7;border:1px solid rgba(66,55,40,.08);padding:18px 20px}
-.modal-group h3{font-size:16px;color:var(--brown);margin:0 0 10px;padding-bottom:8px;border-bottom:1px solid var(--line)}
-.modal-group ul{padding:0 18px 0 0;margin:0}
-.modal-group li{font-size:12px;line-height:1.9;color:#665d53;margin:0 0 5px}
-.modal-notes{background:#eee4dc;padding:18px 20px;margin-top:5px}
-.modal-notes h3{font-size:15px;margin:0 0 8px;color:var(--brown)}
-.modal-notes ul{margin:0;padding-right:18px}
-.modal-notes li{font-size:12px;color:#665d53;line-height:2;margin-bottom:3px}
-.supervision-points{display:grid;gap:12px;margin:25px 0}
-.supervision-point{display:flex;gap:12px;align-items:flex-start;background:#fffaf7;padding:14px 16px;border:1px solid var(--line)}
-.supervision-point b{color:var(--gold);font-size:18px;line-height:1.5}
-.supervision-point p{margin:0;color:#665d53;font-size:13px;line-height:2}
-.modal-cta{display:inline-flex;align-items:center;justify-content:center;background:var(--gold);color:var(--black);padding:13px 24px;font-size:14px;font-weight:800;margin-top:16px;text-decoration:none;transition:transform .2s,background .2s}.modal-cta:hover{transform:translateY(-2px);background:#c5a887}
-body.modal-open{overflow:hidden}
-@media(max-width:850px){.package-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.package-modal{padding:28px 22px}.modal-head h2{font-size:29px}}
-@media(max-width:560px){.packages-section{padding:55px 0 70px}.package-grid{grid-template-columns:1fr;gap:12px}.package-card{min-height:160px;padding:22px}.modal-backdrop{padding:8px}.package-modal{max-height:94vh;padding:22px 15px}.modal-close{margin-top:-8px;margin-left:-7px;width:38px;height:38px}.modal-head{margin-top:-20px;padding-bottom:17px}.modal-head h2{font-size:25px}.modal-groups{grid-template-columns:1fr;gap:10px;padding:17px 0}.modal-group{padding:15px}.modal-group li,.modal-notes li{font-size:12px}}
+  
+/* Vertical, display-only project gallery */
+.gallery-grid{display:flex;flex-direction:column;align-items:center;gap:22px}
+.gallery-item{display:block;width:100%;max-width:1000px;overflow:hidden;background:transparent;position:relative}
+.gallery-item img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;transition:none}
+.gallery-item:after,.gallery-caption{display:none}
+.gallery-item:hover img{transform:none}
+@media(max-width:800px){.gallery-section{padding:65px 0}.gallery-grid{gap:14px}.gallery-item{max-width:100%}}
 
+  </style>
 
-/* Updated packages page layout */
-.packages-title-section{
-  background:var(--cream);
-  padding:82px 0 38px;
-  text-align:center;
-}
-.packages-title-content h1{
-  color:var(--brown);
-  font-size:clamp(42px,6vw,68px);
-  line-height:1.35;
-  margin:0 0 8px;
-  font-weight:800;
-}
-.packages-title-content h2{
-  color:var(--brown);
-  font-size:clamp(22px,3vw,31px);
-  line-height:1.6;
-  margin:0 0 5px;
-  font-weight:700;
-}
-.packages-title-content p{
-  color:var(--muted);
-  font-size:15px;
-  margin:0;
-}
-.packages-section{padding:32px 0 95px}
-.package-grid{
-  display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:24px 18px;
-  align-items:start;
-}
-
-.package-card{min-height:205px}
-.supervision-item{margin-top:26px;display:block;padding:18px;background:#eee4dc;border:1px solid rgba(180,150,116,.45)}
-.supervision-item .package-card{width:100%;min-height:120px;display:flex;flex-direction:column;justify-content:center;padding:18px 28px;background:var(--brown)}
-.supervision-item .package-card:after{display:none}
-.supervision-item .package-card .package-en,.supervision-item .package-card h3,.supervision-item .package-card .package-price,.supervision-item .package-card .package-unit{text-align:right}
-.modal-head .overline{display:none}
-@media(max-width:850px){
-  .packages-title-section{padding:65px 0 28px}
-  .packages-section{padding:28px 0 75px}
-  .package-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-}
-@media(max-width:560px){
-  .packages-title-section{padding:52px 0 22px}
-  .packages-title-content h1{font-size:40px}
-  .packages-title-content h2{font-size:21px}
-  .packages-title-content p{font-size:13px}
-  .package-grid{grid-template-columns:1fr;gap:18px}
-  .package-card{min-height:165px}.supervision-item{padding:12px}
-  }
-
+<style>
+/* تعديلات واجهة الصفحة الرئيسية */
+.hero{ text-align:center; }
+.hero-content{ width:min(100% - 48px,900px); margin-inline:auto; display:flex; flex-direction:column; align-items:center; padding:100px 0 110px; }
+.hero-brand-title{ display:block; direction:ltr; color:var(--gold); font-family:var(--serif); font-size:clamp(25px,4vw,38px); letter-spacing:2px; margin-bottom:16px; }
+.hero h1{ max-width:100%; font-size:clamp(35px,5.5vw,62px); line-height:1.35; margin:0 0 12px; }
+.hero-subtitle{ display:block; font-size:clamp(19px,3vw,29px); color:var(--gold); font-weight:500; margin-top:4px; }
+.hero-slogan{ color:var(--cream); font-size:clamp(20px,3vw,28px); font-weight:500; margin:10px 0 18px; }
+.hero-content>p{ max-width:650px; margin:0 auto 28px; }
+.hero-actions{ justify-content:center; }
+.hero-caption{ display:none; }
+.section-kicker,.section-heading .overline,.video-heading .overline,.client-panel>.overline{ display:none !important; }
+.work-section .section-heading h2,.gallery-section .section-heading h2{ margin-top:0; }
+.video-grid{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+.video-card video{ display:block; width:100%; max-width:320px; aspect-ratio:9/16; height:auto; object-fit:contain; background:#090806; margin:0 auto; }
+.video-note{ display:none !important; }
+.gallery-cta{ display:flex; justify-content:center; margin-top:36px; }
+@media(max-width:800px){.hero-content{padding:80px 0 90px}.hero h1{font-size:clamp(34px,8vw,50px)}.hero-subtitle{font-size:clamp(18px,5vw,24px)}.video-grid{grid-template-columns:1fr}.video-card video{width:min(100%,320px)}}
 </style>
+
 </head>
 <body>
-  <header class="site-header" id="siteHeader"><div class="nav-wrap">
-    <a class="brand" href="index.html" aria-label="عبدالشافي سمارت - الرئيسية"><img src="https://i.postimg.cc/3wk7GN9z/file-00000000dd7081f481e818ae21b8d706.png" alt="شعار عبدالشافي سمارت"></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
-    <nav class="main-nav" id="mainNav"><a href="index.html">الرئيسية</a><a class="active" href="packages.html">الباقات</a><a href="contact.html">تواصل معنا</a></nav>
-  </div></header>
-  <main>
-    <section class="packages-title-section">
-      <div class="container packages-title-content">
-        <h1>شاهد باقاتنا</h1>
-        <h2>اختر الباقة الأنسب لمشروعك</h2>
-        <p>اضغط على أي باقة للاطلاع على التفاصيل</p>
-      </div>
-    </section>
-
-    <section class="packages-section">
-      <div class="container">
-        <div class="package-grid">
-          <button class="package-card" type="button" data-modal="pkg-prestige-3100"><span class="package-en">PRESTIGE</span><h3>بريستيج</h3><span class="package-price">3,100 جنيه</span><span class="package-unit">للمتر المربع · اضغط للتفاصيل</span></button>
-          <button class="package-card" type="button" data-modal="pkg-standard"><span class="package-en">STANDARD</span><h3>ستاندرد</h3><span class="package-price">4,200 جنيه</span><span class="package-unit">للمتر المربع · اضغط للتفاصيل</span></button>
-          <button class="package-card" type="button" data-modal="pkg-prestige-5800"><span class="package-en">PRESTIGE</span><h3>بريستيج بلس</h3><span class="package-price">5,800 جنيه</span><span class="package-unit">للمتر المربع · اضغط للتفاصيل</span></button>
-          <button class="package-card" type="button" data-modal="pkg-royal"><span class="package-en">ROYAL</span><h3>رويال</h3><span class="package-price">7,700 جنيه</span><span class="package-unit">للمتر المربع · اضغط للتفاصيل</span></button>
-          <button class="package-card" type="button" data-modal="pkg-royal-plus"><span class="package-en">ROYAL PLUS</span><h3>رويال بلس</h3><span class="package-price">9,300 جنيه</span><span class="package-unit">للمتر المربع · اضغط للتفاصيل</span></button>
-          <button class="package-card" type="button" data-modal="pkg-crystal"><span class="package-en">CRYSTAL</span><h3>كريستال</h3><span class="package-price">12,000 جنيه</span><span class="package-unit">للمتر المربع · اضغط للتفاصيل</span></button>
-          
-        </div>
-        <div class="supervision-item"><button class="package-card supervision" type="button" data-modal="pkg-supervision"><span class="package-en">SITE SUPERVISION</span><h3>الإشراف على التنفيذ</h3><span class="package-price">نسبة من إجمالي الأعمال</span><span class="package-unit">تُحدد حسب طبيعة وحجم الموقع · اضغط للتفاصيل</span></button></div>
-      </div>
-    </section>
-
-    <div class="modal-backdrop" id="packageModals" aria-hidden="true">
-      <section class="package-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-        <button class="modal-close" type="button" aria-label="إغلاق النافذة">×</button>
-        <div id="modalContent"></div>
-      </section>
+  <header class="site-header" id="siteHeader">
+    <div class="nav-wrap">
+      <a class="brand" href="index.html" aria-label="عبدالشافي سمارت - الرئيسية">
+        <img src="https://i.postimg.cc/3wk7GN9z/file-00000000dd7081f481e818ae21b8d706.png" alt="شعار عبدالشافي سمارت">
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="main-nav" id="mainNav">
+        <a class="active" href="index.html">الرئيسية</a>
+        <a href="packages.html">الباقات</a>
+        <a href="contact.html">تواصل معنا</a>
+      </nav>
     </div>
+  </header>
 
+  <main>
+    <section class="hero">
+      <div class="hero-lines"></div>
+      <div class="container hero-content">
+        <span class="hero-brand-title">Abdel Shafi Smart</span>
+        <h1>عبدالشافي سمارت <span class="hero-subtitle">للتشطيبات والديكور</span></h1>
+        <h2 class="hero-slogan">نحو مساحة تعكس ذوقك</h2>
+        <p>نحوّل رؤيتك إلى واقع من خلال أعمال التشطيب والديكور التي تجمع بين الجودة والإتقان والجمال.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#work">اكتشف الآن <span>↓</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <h2>من نحن</h2>
+          <h3>عبدالشافي سمارت للتشطيبات والديكور <span>(Abdulshafi Smart)</span></h3>
+          <p>شركة متخصصة في مجال تشطيبات العقارات وأعمال الديكور، وتقدم خدمات التشطيب وتجهيز المساحات والإشراف على أعمال التنفيذ، بالإضافة إلى أعمال الدهانات والديكورات المختلفة.</p>
+          <p>تمتلك الشركة خبرة تمتد لعدة سنوات في مجال التشطيبات والإشراف على المشروعات، وتسعى إلى تقديم أعمال تجمع بين الجودة والإتقان والتصميم الجمالي، بما يتناسب مع احتياجات العملاء وتطلعاتهم.</p>
+          <a class="under-link" href="contact.html">ابدأ بالتواصل معنا <span>←</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section work-section" id="work">
+      <div class="container">
+        <div class="section-heading">
+          <div><h2>نصنع مساحات<br><em>تليق بتطلعاتك</em></h2></div>
+          <p>نهتم بكل تفصيلة في رحلة التنفيذ، بداية من تجهيز المساحة وحتى اللمسات النهائية.</p>
+        </div>
+        <div class="work-panels">
+          <article class="client-panel">
+            
+            <div class="panel-icon">✳</div>
+            
+            <h3>ثقتكم هي أساس نجاحنا</h3>
+            <p>نفتخر بثقة عملائنا من الأفراد وأصحاب العقارات والمستثمرين والشركات والمؤسسات، ونسعى دائمًا إلى بناء علاقات طويلة الأمد معهم من خلال تقديم خدمات التشطيب والديكور التي تلبي احتياجاتهم وتواكب تطلعاتهم.</p>
+          </article>
+          <article class="video-panel">
+            
+            <div class="video-heading"><h3>نماذج من أعمالنا</h3></div>
+            <div class="video-grid">
+              <div class="video-card">
+                <video controls playsinline preload="metadata"><source src="shaf.mp4" type="video/mp4">متصفحك لا يدعم تشغيل الفيديو.</video>
+                <span>نموذج أعمال 01</span>
+              </div>
+              <div class="video-card">
+                <video controls playsinline preload="metadata"><source src="Saf.mp4" type="video/mp4">متصفحك لا يدعم تشغيل الفيديو.</video>
+                <span>نموذج أعمال 02</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-heading">
+          <div><h2>شاهد شقتك بعد التشطيب 3D</h2></div>
+          <p class="gallery-intro">جولة بين مجموعة من تفاصيل التشطيب والديكور، من غرف النوم والحمامات إلى المساحات الداخلية واللمسات النهائية.</p>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <img src="https://i.postimg.cc/htTVBLkG/1.jpg" alt="صورة من أعمال عبدالشافي سمارت للتشطيبات والديكور" loading="lazy">
+            <span class="gallery-caption">تفاصيل من تنفيذاتنا</span>
+          </div>
+          <div class="gallery-item">
+            <img src="https://i.postimg.cc/9QZyhd6V/bath2.png" alt="صورة من أعمال عبدالشافي سمارت للتشطيبات والديكور" loading="lazy">
+            <span class="gallery-caption">تفاصيل من تنفيذاتنا</span>
+          </div>
+          <div class="gallery-item">
+            <img src="https://i.postimg.cc/zX9T6tc1/bedroom-2-01.jpg" alt="صورة من أعمال عبدالشافي سمارت للتشطيبات والديكور" loading="lazy">
+            <span class="gallery-caption">تفاصيل من تنفيذاتنا</span>
+          </div>
+          <div class="gallery-item">
+            <img src="https://i.postimg.cc/xTWLhx40/Bedroom1-01jpg.jpg" alt="صورة من أعمال عبدالشافي سمارت للتشطيبات والديكور" loading="lazy">
+            <span class="gallery-caption">تفاصيل من تنفيذاتنا</span>
+          </div>
+          <div class="gallery-item">
+            <img src="https://i.postimg.cc/nhBqJ4yh/IMG-20261214-WA0056.jpg" alt="صورة من أعمال عبدالشافي سمارت للتشطيبات والديكور" loading="lazy">
+            <span class="gallery-caption">تفاصيل من تنفيذاتنا</span>
+          </div>
+          <div class="gallery-item">
+            <img src="https://i.postimg.cc/CxkbgG3M/IMG-20261214-WA0057.jpg" alt="صورة من أعمال عبدالشافي سمارت للتشطيبات والديكور" loading="lazy">
+            <span class="gallery-caption">تفاصيل من تنفيذاتنا</span>
+          </div>
+          <div class="gallery-item">
+            <img src="https://i.postimg.cc/FH304yMr/IMG-20261214-WA0058.jpg" alt="صورة من أعمال عبدالشافي سمارت للتشطيبات والديكور" loading="lazy">
+            <span class="gallery-caption">تفاصيل من تنفيذاتنا</span>
+          </div>
+          <div class="gallery-item">
+            <img src="https://i.postimg.cc/wTSDZfGp/IMG-20261214-WA0061.jpg" alt="صورة من أعمال عبدالشافي سمارت للتشطيبات والديكور" loading="lazy">
+            <span class="gallery-caption">تفاصيل من تنفيذاتنا</span>
+          </div>
+          <div class="gallery-item">
+            <img src="https://i.postimg.cc/bNK1WCBc/IMG-20261214-WA0067.jpg" alt="صورة من أعمال عبدالشافي سمارت للتشطيبات والديكور" loading="lazy">
+            <span class="gallery-caption">تفاصيل من تنفيذاتنا</span>
+          </div>
+          <div class="gallery-item">
+            <img src="https://i.postimg.cc/JzZjLNfw/m-bath1.png" alt="صورة من أعمال عبدالشافي سمارت للتشطيبات والديكور" loading="lazy">
+            <span class="gallery-caption">تفاصيل من تنفيذاتنا</span>
+          </div>
+          <div class="gallery-item">
+            <img src="https://i.postimg.cc/02L7FWB1/Masterroom1.jpg" alt="صورة من أعمال عبدالشافي سمارت للتشطيبات والديكور" loading="lazy">
+            <span class="gallery-caption">تفاصيل من تنفيذاتنا</span>
+          </div>
+        </div>
+        <div class="gallery-cta">
+          <a href="packages.html" class="btn btn-dark">اكتشف الباقات <span>←</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing-strip">
+      <div class="container closing-inner"><span>لديك مشروع في ذهنك؟</span><h2>دعنا نبدأ بتنفيذه</h2><a class="btn btn-light" href="contact.html">تواصل معنا <span>←</span></a></div>
+    </section>
   </main>
-  <footer class="site-footer"><div class="container footer-main">
-    <div class="footer-brand"><img src="https://i.postimg.cc/3wk7GN9z/file-00000000dd7081f481e818ae21b8d706.png" alt="عبدالشافي سمارت"><p>عبدالشافي سمارت للتشطيبات والديكور<br>نعتني بالتفاصيل لنقدم لك مساحة تليق بك.</p></div>
-    <div class="footer-col"><h4>روابط سريعة</h4><a href="index.html">الرئيسية</a><a href="packages.html">الباقات</a><a href="contact.html">تواصل معنا</a></div>
-    <div class="footer-col"><h4>تواصل معنا</h4><a href="tel:01001623685" dir="ltr">010 01623685</a><a href="https://www.facebook.com/share/1A2iZpENSr/" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/abdulshafi_smart?dmpr=MXZ5ZHRlZjV3ZW5nag==" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@smart.decoration7?_r=1&_t=ZS-9CDlKAlB5oi" target="_blank" rel="noopener">TikTok</a></div>
-  </div><div class="container footer-bottom"><span>© <span id="year"></span> عبدالشافي سمارت. جميع الحقوق محفوظة.</span><span>Abdulshafi Smart · Finishing & Decor</span></div></footer>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand"><img src="https://i.postimg.cc/3wk7GN9z/file-00000000dd7081f481e818ae21b8d706.png" alt="عبدالشافي سمارت"><p>عبدالشافي سمارت للتشطيبات والديكور<br>نعتني بالتفاصيل لنقدم لك مساحة تليق بك.</p></div>
+      <div class="footer-col"><h4>روابط سريعة</h4><a href="index.html">الرئيسية</a><a href="packages.html">الباقات</a><a href="contact.html">تواصل معنا</a></div>
+      <div class="footer-col"><h4>تواصل معنا</h4><a href="tel:01001623685" dir="ltr">010 01623685</a><a href="https://www.facebook.com/share/1A2iZpENSr/" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/abdulshafi_smart?dmpr=MXZ5ZHRlZjV3ZW5nag==" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@smart.decoration7?_r=1&_t=ZS-9CDlKAlB5oi" target="_blank" rel="noopener">TikTok</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> عبدالشافي سمارت. جميع الحقوق محفوظة.</span><span>Abdulshafi Smart · Finishing & Decor</span></div>
+  </footer>
   <script>
 const header = document.getElementById('siteHeader');
 const menuToggle = document.getElementById('menuToggle');
@@ -193,120 +251,9 @@ window.addEventListener('scroll', () => {
   previousScroll = currentScroll;
 }, { passive: true });
 
-
-const packageDetails = {
-  "pkg-prestige-3100": {
-    title:"بريستيج", english:"PRESTIGE", price:"3,100 جنيه للمتر المربع",
-    groups:[
-      ["السباكة",["تأسيس الصرف كاسيل ألماني.","مواسير تغذية BR بضمان 10 سنوات.","عزل الحمامات سيكا 107 مع الاختبار.","تأسيس كابينة الشاور واستلام شهادة ضمان.","تشطيب صحي (حوض وبانيو وخلاطات ونواكل) بإجمالي 15,000 جنيه لشقة 100 متر."]],
-      ["الكهرباء",["أسلاك سويدي أصلية بالضمان ومفاتيح وبرايز فينوس.","علب ماجيك ولوحة رئيسية 12 خط.","دفنتير للطرقة فقط ودائرة تلفزيون للريسبشن.","تأسيس كهرباء التكييفات والراوتر أعلى الطرقة."]],
-      ["الأسقف والدهانات",["مصيص للسقف بالكامل وكرانيش جبس.","سيلر مائي و3 سكاكين معجون والبطانة والتلقيط.","وش نهائي دهانات جوتن مضاد للبكتيريا ووشّان نهائي JOTUN."]],
-      ["السيراميك والديكور",["سيراميك فرز أول 60×60 للريسبشن والطرقة حتى 200 جنيه للمتر.","سيراميك فرز أول لأرضيات الغرف وحوائط المطبخ حتى 155 جنيه للمتر.","جانب ديكور ورق حائط أو فيلفيت وحجر مايكا، ومراية LED."]],
-      ["الأبواب والألوميتال",["باب مصفح صيني 1 متر.","أبواب غرف خشب موسكي فرز أول بقشرة أرو.","قطاع PS صغير للحمام والمطبخ مع فتحة الشفاط."]]
-    ]
-  },
-  "pkg-standard": {
-    title:"ستاندرد", english:"STANDARD", price:"4,200 جنيه للمتر المربع",
-    groups:[
-      ["السباكة",["تأسيس صرف كاسيل ألماني ومواسير تغذية BR بضمان 10 سنوات.","عزل الحمامات سيكا 107 مع الاختبار وتأسيس كابينة الشاور.","تأسيس صرف التكييفات واستلام شهادة الضمان.","تشطيب صحي بإجمالي 22,000 جنيه لشقة 150 متر."]],
-      ["الكهرباء",["أسلاك سويدي أصلية ومفاتيح وبرايز فينوس وعلب ماجيك.","لوحة رئيسية 18 خط.","دفنتير للطرقة وغرفة النوم الرئيسية.","دوائر تلفزيون للريسبشن وغرفة النوم الرئيسية، وتأسيس كهرباء التكييفات والراوتر."]],
-      ["الأسقف والدهانات",["جبس بورد للريسبشن والطرقة طبقًا للتصميم شامل LED وسبوتات أحادية (Knauf).","مصيص للسقف بالكامل.","سيلر مائي و3 سكاكين معجون والبطانة والتلقيط ووش نهائي سايبس."]],
-      ["الديكورات والسيراميك",["بانوهات فيوتك حتى 40 متر طولي، وجانب ورق حائط 3D أو فيلفيت.","بروفايل LED حتى 5 أمتار.","سيراميك فرز أول 60×60 للريسبشن والطرقة حتى 300 جنيه للمتر.","سيراميك فرز أول للغرف وحوائط المطبخ حتى 200 جنيه للمتر."]],
-      ["الأبواب والألوميتال",["باب مصفح صيني 1 متر وأبواب غرف خشب موسكي بقشرة أرو.","قطاع PS صغير للحمام والمطبخ مع فتحة الشفاط."]]
-    ]
-  },
-  "pkg-prestige-5800": {
-    title:"بريستيج بلس", english:"PRESTIGE", price:"5,800 جنيه للمتر المربع",
-    groups:[
-      ["السباكة",["تأسيس صرف كاسيل ألماني ومواسير تغذية BR بضمان 10 سنوات.","عزل سيكا 107، وقاطع زجاجي لحمام واحد، وتأسيس كابينة الشاور وصرف التكييفات.","تشطيب صحي بإجمالي 28,000 جنيه لشقة 150 متر."]],
-      ["الكهرباء",["أسلاك سويدي ومفاتيح وبرايز فينوس وعلب ماجيك.","لوحة رئيسية 18 خط ودفنتير للطرقة وغرفتين نوم والريسبشن.","LED وسبوتات في الجبسوم بورد، دوائر تلفزيون وإنترنت، فيش أجهزة المطبخ عالية التحميل.","تأسيس كهرباء التكييفات وخراطيم الشاتر وكشافا طوارئ فينوس."]],
-      ["الأسقف والدهانات",["جبسوم بورد بكامل صافي مساحة الشقة شامل الحمام والمطبخ، مع LED وسبوتات.","ألواح حمراء مقاومة للحريق للمطبخ وخضراء مقاومة للرطوبة للحمامات، ومصيص للسقف.","سيلر مائي و3 سكاكين معجون وبطانة وتلقيط ودهانات JOTUN."]],
-      ["الديكورات",["تجاليد بديل رخام حتى 6 أمتار (لوحان)، وخشب ممشط حتى 5 أمتار.","جانب ورق حائط لكل غرفة، وبانوهات فيوتك حتى 40 مترًا.","جانب حجر مايكا وبروفايل LED حتى 7 أمتار."]],
-      ["السيراميك والأبواب",["بورسلين مستورد للريسبشن والطرقة حتى 520 جنيهًا للمتر.","سيراميك شرائح باركيه كليوباترا للغرف حتى 230 جنيهًا للمتر.","جلسات رخام أعلى قواعد الدفن، وأرضيات وحوائط المطبخ والحمام حتى 230 جنيهًا للمتر.","باب مصفح تركي متوسط 7,500 جنيه وأبواب غرف صيني مستوردة، وتأسيس فريون حتى 7 أمتار."]]
-    ]
-  },
-  "pkg-royal": {
-    title:"رويال", english:"ROYAL", price:"7,700 جنيه للمتر المربع",
-    groups:[
-      ["السباكة",["تأسيس صرف كاسيل ألماني ومواسير تغذية BR بضمان 10 سنوات وعزل سيكا 107.","قاطع زجاجي لحمام واحد وتأسيس عدد 2 خزان دفن وكابينة شاور.","توريد كابينة شاور سيكوريت 10 مم مصنفر مفصلي، وتأسيس صرف التكييفات.","تشطيب صحي بإجمالي 38,000 جنيه لشقة 150 متر."]],
-      ["الكهرباء",["أسلاك سويدي ومفاتيح وبرايز فينوس وعلب ماجيك وLED وسبوتات.","لوحة رئيسية 24 خط ودفنتير بكامل الوحدة.","دوائر تلفزيون وإنترنت، تأسيس كهرباء التكييفات والراوتر.","فيش ثلاثية لأجهزة المطبخ، تأسيس ساوند سيستم وأماكن 6 كاميرات، و6 كشافات طوارئ."]],
-      ["الأسقف والدهانات",["جبسوم بورد بكامل صافي مساحة الشقة شامل الحمام والمطبخ، مع 100 متر إضافي حسب المواصفات.","ألواح مقاومة للحريق والرطوبة ومصيص للسقف.","سيلر مائي و4 سكاكين معجون وبطانة وتلقيط ووشّان سايبس ودهانات فيلفيت."]],
-      ["الديكورات",["بانوهات فيوتك حتى 50 مترًا طوليًا وجانبان ورق حائط.","بديل رخام حتى 12 مترًا (4 ألواح)، وخشب ممشط حتى 9 أمتار.","جانب حجر مايكا وبروفايل LED حتى 15 مترًا."]],
-      ["السيراميك والأبواب",["رخام إمبيرادور للريسبشن والطرقة، وHDF للغرف حتى 360 جنيهًا للمتر أو شرائح باركيه كليوباترا حتى 310 جنيهات.","حوائط المطبخ والحمام فرز أول حتى 360 جنيهًا للمتر مع خورنقات وأرفف.","باب مصفح تركي حتى 10,000 جنيه وأبواب غرف تركي أو أوكراني.","تأسيس فريون حتى 13 مترًا وتجهيزات ساوند سيستم."]]
-    ]
-  },
-  "pkg-royal-plus": {
-    title:"رويال بلس", english:"ROYAL PLUS", price:"9,300 جنيه للمتر المربع",
-    groups:[
-      ["السباكة",["تأسيس صرف كاسيل ألماني ومواسير تغذية BR بضمان 10 سنوات وعزل سيكا 107.","قاطعان زجاجيان لحمامين وتأسيس خزان دفن لحمام واحد.","تأسيس صرف التكييفات واستلام شهادة الضمان.","تشطيب صحي بإجمالي 33,000 جنيه لشقة 150 متر."]],
-      ["الكهرباء",["أسلاك سويدي ومفاتيح وبرايز فينوس وعلب ماجيك وLED وسبوتات.","لوحة رئيسية 24 خط ودفنتير للطرقة وغرفتين نوم والريسبشن.","دوائر تلفزيون وإنترنت وتأسيس كهرباء التكييفات والراوتر.","فيش ثلاثية للمطبخ وخراطيم ساوند سيستم وأماكن 4 كاميرات و4 كشافات طوارئ."]],
-      ["الأسقف والدهانات",["جبسوم بورد بكامل صافي مساحة الشقة شامل الحمام والمطبخ و50 مترًا إضافيًا.","ألواح مقاومة للحريق والرطوبة ومصيص للسقف.","سيلر مائي و3 سكاكين معجون وبطانة وتلقيط ودهانات JOTUN ووشّان سايبس."]],
-      ["الديكورات",["بانوهات فيوتك حتى 50 مترًا طوليًا و3 جوانب ورق حائط.","بديل رخام حتى 9 أمتار (3 ألواح) وأعمال تجاليد 3D.","تجاليد خشب ممشط حتى 9 أمتار، وحجر مايكا وبروفايل LED ومرايا LED تاتش."]],
-      ["السيراميك والأبواب",["بورسلين مستورد هندي أو إسباني للريسبشن والطرقة حتى 810 جنيهات للمتر.","شرائح باركيه كليوباترا للغرف حتى 310 جنيهات للمتر.","جلسات رخام مضاءة LED ومعابر وعتبة رخام إمبيرادور.","باب مصفح تركي حتى 12,000 جنيه وأبواب غرف تركي أو أوكراني.","تأسيس فريون حتى 28 مترًا."]]
-    ]
-  },
-  "pkg-crystal": {
-    title:"كريستال", english:"CRYSTAL", price:"12,000 جنيه للمتر المربع",
-    groups:[
-      ["السباكة",["تأسيس صرف كاسيل ألماني ومواسير تغذية BR بضمان 10 سنوات وعزل سيكا 107.","توريد وتركيب كابينتي شاور سيكوريت 10 مم، و3 قواعد دفن وقاعدتين معلقتين.","تأسيس خلاطات شاور وقواعد دفن ورين شاور وصرف التكييفات.","تشطيب صحي بإجمالي 80,000 جنيه لشقة 150 متر."]],
-      ["الكهرباء والأنظمة",["أسلاك سويدي ومفاتيح وبرايز فينوس وعلب ماجيك وLED وسبوتات.","لوحة رئيسية 32 خط ودفنتير بكامل الوحدة.","تلفزيون وإنترنت وساوند سيستم وكهرباء التكييفات.","تأسيس كاميرات داخلية وخارجية بكامل الشقة، وكشافات طوارئ وقاطع فرق جهد ودائرة ستالايت."]],
-      ["الأسقف والدهانات",["جبسوم بورد بكامل الشقة حسب التصميم شامل LED وسبوتات، مع ألواح مقاومة للحريق والرطوبة.","مصيص للسقف بالكامل.","سيلر مائي و5 سكاكين معجون وبطانة وتلقيط ودهانات JOTUN وفيلفيت واستوك."]],
-      ["الديكورات",["ماجنتك لايت حتى 12 مترًا وورق حائط 3D لكل غرفة.","بديل رخام حتى 20 مترًا (7 ألواح)، وتجاليد 3D وخشب ممشط حتى 15 مترًا.","حجر مايكا وبروفايل LED حتى 30 مترًا وبانوهات فيوتك حتى 90 مترًا.","6 أباليك وكرانيش فيوتك للمطبخ والحمامات وشرائط ذهبية حتى 35 مترًا و3 مرايا LED تاتش."]],
-      ["الأرضيات والأبواب",["رخام مستورد للريسبشن والطرقة مع الكنار والجلي، وHDF للغرف حتى 650 جنيهًا للمتر.","جلسات رخام مضاءة LED وخورنقات وأرفف حمام ومعابر وعتبة رخام إمبيرادور.","باب مصفح إيطالي حتى 20,000 جنيه وأبواب غرف تركي أو أوكراني.","تأسيس فريون حتى 40 مترًا وشفاطان، وتجهيز ساوند سيستم كامل."]],
-      ["إضافات مميزة",["تحكم سمارت في إنارة الريسبشن من خلال التطبيق واللمس.","تصميم 3D كامل للشقة مجانًا.","جاكوزي مجانًا للمساحات الأكبر من 160 مترًا."]]
-    ]
-  }
-};
-const generalNotes = [
-  "الأسعار المذكورة للمتر المربع وفق تفاصيل العرض المقدم، ويتم تأكيدها بعد المعاينة والمقايسة.",
-  "الاستلام الأساسي على مرحلة المحارة والحلوق؛ وفي حالة الاستلام على الطوب الأحمر تضاف 450 جنيهًا للمتر مع تنفيذ المحارة واستلامها هندسيًا.",
-  "في حالة التجديد وتكسير الشقة بالكامل ثم بدء الأعمال من التأسيسات، تضاف 300 جنيه للمتر.",
-  "يمكن دمج الباقات لتناسب احتياجات العميل. تشطيب الحمامات وتوريد الخلاطات والقواعد والإكسسوارات والمرايات والشاور بانل يختلف حسب الباقة.",
-  "تنفيذ المطبخ يُحسب وفق الخامة المختارة، مثل الكلادينج والبولي لاك والمي جلاس واليوفي لاك والخشمنيوم والأكريليك والألومنيوم. والفرش له مقايسة منفصلة.",
-  "مدة التنفيذ التقديرية من 60 إلى 90 يومًا. سعر متر التصميم 200 جنيه عند اختيار باقة بدون تصميم.",
-  "السداد على مراحل وفق العرض: دفعات مرتبطة بالتأسيسات، والأسقف، والسيراميك، والدهانات، والاستلام النهائي وشهادات الضمان."
-];
-const backdrop = document.getElementById('packageModals');
-const modalContent = document.getElementById('modalContent');
-const closeModalButton = document.querySelector('.modal-close');
-function openPackageModal(key){
-  if(key === 'pkg-supervision'){
-    modalContent.innerHTML = `
-      <div class="modal-head"><h2 id="modalTitle">الإشراف على التنفيذ<small>نسبة من إجمالي الأعمال المنفذة</small></h2><p>خدمة متابعة وإشراف على مراحل تنفيذ أعمال التشطيب بالموقع.</p></div>
-      <div class="supervision-points">
-        <div class="supervision-point"><b>01</b><p>سعر نسبة الإشراف يُحسب كنسبة من إجمالي الأعمال التي نتولى الإشراف عليها وتنفيذها، ولا توجد نسبة ثابتة؛ إذ تختلف من موقع لآخر حسب طبيعة المشروع وحجم الأعمال.</p></div>
-        <div class="supervision-point"><b>02</b><p>يوجد مهندس قائم في الموقع لمتابعة الأعمال والإشراف على التنفيذ.</p></div>
-        <div class="supervision-point"><b>03</b><p>يتم إنشاء مجموعة واتساب خاصة بالمشروع لمتابعة كل خطوة، وإطلاع حضرتك على سير العمل بالصور وتحديثات مراحل التنفيذ.</p></div>
-        <div class="supervision-point"><b>04</b><p>بعد التسليم تحصل على ضمان على جميع الأعمال التي قمنا بتنفيذها، وفقًا لشروط الضمان المتفق عليها.</p></div>
-      </div>
-      <div class="modal-notes"><h3>تحديد نسبة الإشراف</h3><ul><li>يتم تحديد النسبة بعد معرفة موقع المشروع ومعاينة الأعمال المطلوبة وحجمها.</li><li>لا يتم عرض نسبة موحدة قبل دراسة تفاصيل كل مشروع.</li></ul></div>
-      <a class="modal-cta" href="https://wa.me/201001623685?text=${encodeURIComponent('مرحبا فريق عمل عبدالشافي سمارت اريد طلب خدمة الإشراف على التنفيذ')}" target="_blank" rel="noopener">اطلب خدمة الإشراف عبر واتساب ←</a>`;
-  } else {
-    const pkg = packageDetails[key];
-    if(!pkg) return;
-    modalContent.innerHTML = `
-      <div class="modal-head"><h2 id="modalTitle">${pkg.title}<small>${pkg.price}</small></h2><p>تفاصيل البنود الأساسية المشمولة في الباقة.</p></div>
-      <div class="modal-groups">${pkg.groups.map(group => `<section class="modal-group"><h3>${group[0]}</h3><ul>${group[1].map(item=>`<li>${item}</li>`).join('')}</ul></section>`).join('')}</div>
-      <div class="modal-notes"><h3>ملاحظات مهمة قبل التعاقد</h3><ul>${generalNotes.map(item=>`<li>${item}</li>`).join('')}</ul></div>
-      <a class="modal-cta" href="https://wa.me/201001623685?text=${encodeURIComponent('مرحبا فريق عمل عبدالشافي سمارت اريد طلب باقة ' + pkg.title)}" target="_blank" rel="noopener">اطلب هذه الباقة عبر واتساب ←</a>`;
-  }
-  backdrop.classList.add('open');
-  backdrop.setAttribute('aria-hidden','false');
-  document.body.classList.add('modal-open');
-  closeModalButton.focus();
-}
-function closePackageModal(){
-  backdrop.classList.remove('open');
-  backdrop.setAttribute('aria-hidden','true');
-  document.body.classList.remove('modal-open');
-}
-document.querySelectorAll('[data-modal]').forEach(card=>card.addEventListener('click',()=>openPackageModal(card.dataset.modal)));
-closeModalButton.addEventListener('click',closePackageModal);
-backdrop.addEventListener('click',event=>{if(event.target===backdrop) closePackageModal();});
-document.addEventListener('keydown',event=>{if(event.key==='Escape' && backdrop.classList.contains('open')) closePackageModal();});
-
 const year = document.getElementById('year');
 if (year) year.textContent = new Date().getFullYear();
 
   </script>
-</body></html>
+</body>
+</html>
