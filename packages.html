@@ -221,7 +221,7 @@ function closeModal() {
 }
 document.querySelectorAll('[data-key]').forEach(c => c.onclick = () => openModal(c.dataset.key));
 $('close').onclick = closeModal;
-backdrop.onclick = e => e.target === backdrop && closeModal();
+backdrop.onclick = e => { if (e.target === backdrop) closeModal(); };
 addEventListener('keydown', e => e.key === 'Escape' && backdrop.classList.contains('open') && closeModal());
 $('year').textContent = new Date().getFullYear();
 </script>
